@@ -1,0 +1,149 @@
+/* Basit sıfırlama */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    font-family: Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    color: #222;
+    background: #f7f7fb
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px
+}
+
+/* Navbar */
+.navbar {
+    background: #ffffff;
+    border-bottom: 1px solid #e6e6ef;
+    position: sticky;
+    top: 0;
+    z-index: 10
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px
+}
+
+.brand {
+    font-weight: 700;
+    color: #111;
+    text-decoration: none
+}
+
+.nav .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 18px
+}
+
+.nav-links a {
+    color: #333;
+    text-decoration: none;
+    padding: 8px 6px;
+    border-radius: 6px
+}
+
+.nav-links a:hover {
+    background: #f0f0ff
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    font-size: 22px
+}
+
+/* Hero */
+.hero {
+    padding: 56px 0;
+    background: linear-gradient(180deg, #ffffff, #fbfcff)
+}
+
+.hero h1 {
+    font-size: clamp(28px, 4vw, 44px);
+    margin-bottom: 12px
+}
+
+.hero p {
+    color: #444;
+    margin-bottom: 12px
+}
+
+.cta {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #2b6cff;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none
+}
+
+.section {
+    padding: 36px 0
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 12px
+}
+
+.card {
+    background: white;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #ececf5
+}
+
+.site-footer {
+    padding: 18px 0;
+    text-align: center;
+    color: #666
+}
+
+/* Mobile */
+@media (max-width:720px) {
+    .menu-toggle {
+        display: block
+    }
+
+    .nav {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 64px;
+        background: white;
+        border-bottom: 1px solid #eaeaf5;
+        display: none
+    }
+
+    .nav.open {
+        display: block
+    }
+
+    .nav .nav-links {
+        flex-direction: column;
+        padding: 12px
+    }
+}
+
+/* Küçük görsel iyileştirmeler */
+.brand {
+    font-size: 16px
+}
+
+.nav-links li {
+    list-style: none
+}
